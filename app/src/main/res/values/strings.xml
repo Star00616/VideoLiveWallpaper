@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Path: app/src/main/res/values/strings.xml -->
+<resources>
+    <string name="app_name">Video Photo Wallpaper</string>
+    <string name="wallpaper_name">Video Photo Wallpaper</string>
+    <string name="wallpaper_description">Plays your video once on unlock, then stays on the last frame.</string>
+    <string name="subtitle">Your video plays once on every unlock, then stays still like a photo.</string>
+    <string name="select_video">Select Video from Gallery</string>
+    <string name="apply_wallpaper">Apply Live Wallpaper</string>
+    <string name="no_video">No video selected</string>
+    <string name="video_selected">Video selected ✓</string>
+    <string name="select_first">Please select a video first</string>
+    <string name="permission_failed">Could not keep access to this video. Try another one.</string>
+    <string name="not_supported">Live wallpapers are not supported on this device</string>
+</resources>
